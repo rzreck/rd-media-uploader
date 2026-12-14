@@ -1,1 +1,1 @@
-# rd-media-uploader
+# RD Media Uploader
